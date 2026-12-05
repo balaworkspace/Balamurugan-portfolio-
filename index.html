@@ -1,502 +1,439 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <!-- SEO Meta Tags -->
-        <title>Balamurugan S | Full Stack Developer & Software Engineer</title>
-        <meta name="description" content="Balamurugan S — MCA student and Full Stack Developer specializing in Python, Flask, Machine Learning, and REST APIs. Open to Software Engineer and Developer roles.">
-        <meta name="keywords" content="Balamurugan, Full Stack Developer, Software Engineer, Python Developer, Flask, Machine Learning, MCA, Tamil Nadu, Web Developer">
-        <meta name="author" content="Balamurugan S">
-        <meta name="robots" content="index, follow">
+    <!-- SEO -->
+    <title>Balamurugan S | Full Stack Developer</title>
+    <meta name="description" content="Balamurugan S — Full Stack Developer (MCA, 2026) building web applications with React, Node.js, Next.js and Python, and AI-powered tools using RAG, vector search and Google Gemini. Open to full-time roles.">
+    <meta name="keywords" content="Balamurugan S, Full Stack Developer, MERN Stack, React, Node.js, Next.js, Python, Flask, RAG, Generative AI, Supabase, Software Engineer, Tamil Nadu">
+    <meta name="author" content="Balamurugan S">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0a0f1c">
 
-        <!-- Open Graph -->
-        <meta property="og:title" content="Balamurugan S | Full Stack Developer & Software Engineer">
-        <meta property="og:description" content="MCA student specializing in Python, Flask, Machine Learning, and modern web development. Building scalable web apps and AI-powered solutions.">
-        <meta property="og:type" content="website">
-        <meta property="og:url" content="https://balaworkspace.github.io/Balamurugan-portfolio-/">
-        <meta property="og:image" content="about1.jpg">
+    <!-- Open Graph -->
+    <meta property="og:title" content="Balamurugan S | Full Stack Developer">
+    <meta property="og:description" content="Full Stack Developer building web apps and AI-powered tools — React, Node.js, Next.js, Python, RAG and vector search.">
+    <meta property="og:type" content="website">
 
-        <link rel="stylesheet" href="stylesheet.css">
-        <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-        <script src="https://unpkg.com/typed.js@2.0.15/dist/typed.umd.js"></script>
-    </head>
-    <body>
-        <!-- ===== HEADER / NAV ===== -->
-        <header class="header">
-            <a href="#" class="logo">Balamurugan</a>
+    <!-- Fonts & icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
 
-            <nav class="navbar">
-                <a href="#home" style="--i:1">Home</a>
-                <a href="#about" style="--i:2">About</a>
-                <a href="#skills" style="--i:3">Skills</a>
-                <a href="#projects" style="--i:4">Projects</a>
-                <a href="#experience" style="--i:5">Experience</a>
-                <a href="#contact" style="--i:6">Contact</a>
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+
+    <!-- ===== HEADER / NAV ===== -->
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="#home" class="logo" aria-label="Balamurugan S — home">
+                <span class="logo-mark">B</span><span class="logo-text">Balamurugan<span class="logo-dot">.</span></span>
+            </a>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navbar">
+                <i class='bx bx-menu'></i>
+            </button>
+
+            <nav class="navbar" id="navbar">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#experience">Experience</a>
+                <a href="#contact" class="nav-cta">Contact</a>
             </nav>
-        </header>
+        </div>
+    </header>
 
-        <!-- ===== HERO / HOME ===== -->
-        <section class="home" id="home">
-            <div class="home-content">
-                <h3>Hello, It's Me</h3>
-                <h1>Balamurugan S</h1>
-                <h3>And I'm a <span class="text"></span></h3>
-                <p>Building scalable web applications, AI-powered solutions,<br>and modern software experiences.</p>
-                <div class="home-sci">
-                    <a href="mailto:balaworkspace1@gmail.com" style="--i:7" aria-label="Email"><i class='bx bxs-envelope'></i></a>
-                    <a href="https://www.linkedin.com/in/balamurugan30" target="_blank" rel="noopener" style="--i:8" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
-                    <a href="https://github.com/balaworkspace" target="_blank" rel="noopener" style="--i:9" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+    <main>
+        <!-- ===== HERO ===== -->
+        <section class="hero" id="home">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <span class="status-pill"><span class="status-dot"></span> Open to full-time roles</span>
+                    <h1>Balamurugan S</h1>
+                    <p class="hero-role">Full Stack Developer <span class="sep">·</span> AI Applications</p>
+                    <p class="hero-lead">I build full-stack web applications and AI-powered tools — from React interfaces and REST APIs to retrieval-augmented generation with vector search.</p>
+
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">View my work <i class='bx bx-right-arrow-alt'></i></a>
+                        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+                    </div>
+
+                    <div class="hero-social">
+                        <a href="https://github.com/balaworkspace" target="_blank" rel="noopener" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+                        <a href="https://www.linkedin.com/in/balamurugan30" target="_blank" rel="noopener" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                        <a href="mailto:balaworkspace1@gmail.com" aria-label="Email"><i class='bx bx-envelope'></i></a>
+                    </div>
                 </div>
-                <a href="#about" class="btn-box">More About Me</a>
+
+                <div class="hero-visual">
+                    <div class="photo-frame">
+                        <img src="hero.jpg" alt="Portrait of Balamurugan S" width="440" height="550" fetchpriority="high">
+                    </div>
+                    <div class="hero-badge">
+                        <i class='bx bxs-graduation'></i>
+                        <div>
+                            <strong>MCA Graduate</strong>
+                            <span>Class of 2026</span>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
 
         <!-- ===== ABOUT ===== -->
-        <section class="about" id="about">
-            <div class="about-img">
-                <img src="about1.jpg" alt="Balamurugan S — Full Stack Developer" width="300" loading="lazy">
-            </div>
-            <div class="about-text">
-                <h2>About<span> Me</span></h2>
-                <h4>Full Stack Developer · Software Engineer</h4>
-                <p>I'm an MCA student (2026 batch, 80%) at Dhanalakshmi Srinivasan University with hands-on experience building full-stack web applications and machine learning pipelines. I enjoy turning complex problems into clean, efficient solutions — from designing REST APIs in Flask to training CNN models for real-world use cases.</p>
-                <p style="margin-top: 1rem;">My technical toolkit spans Python, JavaScript, MySQL, and MongoDB, and I've strengthened these skills through two internships and independent end-to-end projects. I'm actively seeking Software Engineer or Developer roles where I can contribute, grow, and make a meaningful impact.</p>
-                <a href="https://balaworkspace.github.io/Balamurugan-portfolio-/" class="btn-box" target="_blank" rel="noopener">View My Work</a>
+        <section class="section" id="about">
+            <div class="container about-grid">
+                <div class="about-photo reveal">
+                    <img src="about1.jpg" alt="Balamurugan S" width="400" height="500" loading="lazy">
+                </div>
+
+                <div class="about-text reveal">
+                    <p class="eyebrow">01 · About</p>
+                    <h2 class="section-title">Developer who likes shipping things end to end</h2>
+                    <p>I'm a Full Stack Developer and a 2026 MCA graduate from Dhanalakshmi Srinivasan University. I work across the stack — designing REST APIs, building responsive interfaces in React and Next.js, and modelling data in MongoDB, MySQL and PostgreSQL.</p>
+                    <p>Lately my focus has been AI-powered applications. I recently built and deployed a retrieval-augmented generation system that lets you chat with your own documents, using Google Gemini embeddings and vector search on Supabase. I'm also deepening my AI/ML foundations through the Applied AI &amp; ML Essentials programme at Vishlesan i-Hub, IIT Patna.</p>
+                    <p>I've completed two internships and I'm looking for a Software Engineer or Full Stack Developer role where I can ship real products and keep learning.</p>
+
+                    <dl class="facts">
+                        <div><dt>Based in</dt><dd>Tamil Nadu, India</dd></div>
+                        <div><dt>Education</dt><dd>MCA, 2026</dd></div>
+                        <div><dt>Experience</dt><dd>2 internships</dd></div>
+                        <div><dt>Work mode</dt><dd>Remote or on-site</dd></div>
+                    </dl>
+                </div>
             </div>
         </section>
 
         <!-- ===== SKILLS ===== -->
-        <section class="skills" id="skills">
-            <h1 class="sub-title">My <span>Skills</span></h1>
-
-            <div class="skills-container">
-                <!-- Technical Skill Bars -->
-                <div class="container1">
-                    <h1 class="heading1">Technical Skills</h1>
-                    <div class="technical-bars">
-
-                        <div class="skill">
-                            <div class="bar"><i class='bx bxl-python'></i> <span>Python</span></div>
-                            <div class="progress-line python"><span></span></div>
-                        </div>
-
-                        <div class="skill">
-                            <div class="bar"><i class='bx bxl-javascript'></i> <span>JavaScript</span></div>
-                            <div class="progress-line js"><span></span></div>
-                        </div>
-
-                        <div class="skill">
-                            <div class="bar"><i class='bx bxl-html5'></i> <span>HTML5 &amp; CSS3</span></div>
-                            <div class="progress-line html"><span></span></div>
-                        </div>
-
-                        <div class="skill">
-                            <div class="bar"><i class='bx bx-data'></i> <span>MySQL / MongoDB</span></div>
-                            <div class="progress-line sql"><span></span></div>
-                        </div>
-
-                        <div class="skill">
-                            <div class="bar"><i class='bx bx-brain'></i> <span>Machine Learning</span></div>
-                            <div class="progress-line ml"><span></span></div>
-                        </div>
-
-                        <div class="skill">
-                            <div class="bar"><i class='bx bx-server'></i> <span>Flask / REST APIs</span></div>
-                            <div class="progress-line flask"><span></span></div>
-                        </div>
-
-                    </div>
+        <section class="section section-alt" id="skills">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">02 · Skills</p>
+                    <h2 class="section-title">Tools I work with</h2>
                 </div>
 
-                <!-- Soft Skills Radials -->
-                <div class="container2">
-                    <h1 class="heading1">Professional Skills</h1>
-                    <div class="radial-bars">
-                        <div class="radial-bar">
-                            <svg x="0px" y="0px" viewBox="0 0 200 200">
-                                <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
-                                <circle class="path path-1" cx="100" cy="100" r="80"></circle>
-                            </svg>
-                            <div class="percentage">85%</div>
-                            <div class="text">Problem Solving</div>
-                        </div>
-
-                        <div class="radial-bar">
-                            <svg x="0px" y="0px" viewBox="0 0 200 200">
-                                <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
-                                <circle class="path path-2" cx="100" cy="100" r="80"></circle>
-                            </svg>
-                            <div class="percentage">80%</div>
-                            <div class="text">Team Work</div>
-                        </div>
-
-                        <div class="radial-bar">
-                            <svg x="0px" y="0px" viewBox="0 0 200 200">
-                                <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
-                                <circle class="path path-3" cx="100" cy="100" r="80"></circle>
-                            </svg>
-                            <div class="percentage">75%</div>
-                            <div class="text">Communication</div>
-                        </div>
-
-                        <div class="radial-bar">
-                            <svg x="0px" y="0px" viewBox="0 0 200 200">
-                                <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
-                                <circle class="path path-4" cx="100" cy="100" r="80"></circle>
-                            </svg>
-                            <div class="percentage">90%</div>
-                            <div class="text">Adaptability</div>
-                        </div>
+                <div class="skills-grid">
+                    <div class="skill-card reveal">
+                        <div class="skill-card-head"><i class='bx bx-code-curly'></i><h3>Languages</h3></div>
+                        <ul class="chips">
+                            <li>JavaScript</li><li>TypeScript</li><li>Python</li><li>SQL</li><li>Java</li>
+                        </ul>
                     </div>
 
-                    <!-- Skill Tags -->
-                    <div class="skill-tags">
-                        <span class="tag">Git &amp; GitHub</span>
-                        <span class="tag">REST APIs</span>
-                        <span class="tag">Flask</span>
-                        <span class="tag">Bootstrap</span>
-                        <span class="tag">Scikit-learn</span>
-                        <span class="tag">OpenCV</span>
-                        <span class="tag">TensorFlow</span>
-                        <span class="tag">AWS (EC2, S3)</span>
-                        <span class="tag">Postman</span>
-                        <span class="tag">VS Code</span>
-                        <span class="tag">DSA</span>
-                        <span class="tag">DBMS</span>
+                    <div class="skill-card reveal">
+                        <div class="skill-card-head"><i class='bx bx-layout'></i><h3>Frontend</h3></div>
+                        <ul class="chips">
+                            <li>React</li><li>Next.js</li><li>HTML5</li><li>CSS3</li><li>Tailwind CSS</li><li>Bootstrap</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <div class="skill-card-head"><i class='bx bx-server'></i><h3>Backend</h3></div>
+                        <ul class="chips">
+                            <li>Node.js</li><li>Express.js</li><li>Flask</li><li>REST APIs</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <div class="skill-card-head"><i class='bx bx-data'></i><h3>Databases</h3></div>
+                        <ul class="chips">
+                            <li>MongoDB</li><li>MySQL</li><li>PostgreSQL</li><li>Supabase</li><li>pgvector</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <div class="skill-card-head"><i class='bx bx-brain'></i><h3>AI &amp; Machine Learning</h3></div>
+                        <ul class="chips">
+                            <li>Generative AI</li><li>Google Gemini API</li><li>RAG</li><li>Embeddings &amp; vector search</li><li>Scikit-learn</li><li>TensorFlow</li><li>OpenCV</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <div class="skill-card-head"><i class='bx bx-cloud'></i><h3>Tools &amp; Cloud</h3></div>
+                        <ul class="chips">
+                            <li>Git &amp; GitHub</li><li>Vercel</li><li>AWS (EC2, S3)</li><li>Postman</li><li>VS Code</li>
+                        </ul>
                     </div>
                 </div>
             </div>
         </section>
 
         <!-- ===== PROJECTS ===== -->
-        <section class="services" id="projects">
+        <section class="section" id="projects">
             <div class="container">
-                <h1 class="sub-title">My <span>Projects</span></h1>
-                <div class="services-list">
-
-                    <!-- Project 1 -->
-                    <div class="project-card">
-                        <i class='bx bx-food-menu' style='color:#00eeff'></i>
-                        <span class="project-badge">AI / Machine Learning</span>
-                        <h2>Food Classification &amp; Calorie Prediction</h2>
-                        <p>An AI-powered web application that classifies food images and predicts calorie values in real time. Trained a CNN model on 5,000+ labelled food images, achieving ~87% classification accuracy, and exposed it through a Flask REST API with a responsive HTML/CSS frontend.</p>
-                        <ul class="project-features">
-                            <li><i class='bx bx-check-circle'></i> ~87% classification accuracy</li>
-                            <li><i class='bx bx-check-circle'></i> Flask REST API with image upload</li>
-                            <li><i class='bx bx-check-circle'></i> OpenCV preprocessing pipeline</li>
-                            <li><i class='bx bx-check-circle'></i> Real-time nutritional insights</li>
-                        </ul>
-                        <div class="tech-stack">
-                            <span>Python</span><span>Flask</span><span>Scikit-learn</span><span>OpenCV</span><span>HTML/CSS</span>
-                        </div>
-                        <div class="project-btns">
-                            <a href="https://github.com/balaworkspace" target="_blank" rel="noopener" class="read">
-                                <i class='bx bxl-github'></i> GitHub
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Project 2 -->
-                    <div class="project-card">
-                        <i class='bx bx-leaf' style='color:#00eeff'></i>
-                        <span class="project-badge">IoT / Embedded</span>
-                        <h2>IoT Greenhouse Monitoring System</h2>
-                        <p>A precision-agriculture prototype that collects real-time temperature, humidity, and soil-moisture data from IoT sensors and logs readings to a central dashboard. Automated threshold-based alerts reduce manual monitoring effort and enable timely climate-control decisions.</p>
-                        <ul class="project-features">
-                            <li><i class='bx bx-check-circle'></i> Real-time sensor data collection</li>
-                            <li><i class='bx bx-check-circle'></i> Automated threshold alerts</li>
-                            <li><i class='bx bx-check-circle'></i> MySQL data pipeline for trend analysis</li>
-                            <li><i class='bx bx-check-circle'></i> Precision agriculture focus</li>
-                        </ul>
-                        <div class="tech-stack">
-                            <span>Python</span><span>IoT Sensors</span><span>MySQL</span><span>Embedded Systems</span>
-                        </div>
-                        <div class="project-btns">
-                            <a href="https://github.com/balaworkspace" target="_blank" rel="noopener" class="read">
-                                <i class='bx bxl-github'></i> GitHub
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Project 3 -->
-                    <div class="project-card">
-                        <i class='bx bx-code-alt' style='color:#00eeff'></i>
-                        <span class="project-badge">Web Development</span>
-                        <h2>Personal Portfolio Website</h2>
-                        <p>Designed and developed a fully responsive portfolio website deployed on GitHub Pages with zero downtime. Features smooth CSS animations, JavaScript-driven interactivity, semantic HTML for accessibility, and SEO-optimised metadata — built entirely without any framework.</p>
-                        <ul class="project-features">
-                            <li><i class='bx bx-check-circle'></i> Fully responsive across all devices</li>
-                            <li><i class='bx bx-check-circle'></i> Smooth CSS animations &amp; typed.js</li>
-                            <li><i class='bx bx-check-circle'></i> Deployed on GitHub Pages</li>
-                            <li><i class='bx bx-check-circle'></i> SEO &amp; accessibility optimised</li>
-                        </ul>
-                        <div class="tech-stack">
-                            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>GitHub Pages</span>
-                        </div>
-                        <div class="project-btns">
-                            <a href="https://github.com/balaworkspace/Balamurugan-portfolio-" target="_blank" rel="noopener" class="read">
-                                <i class='bx bxl-github'></i> GitHub
-                            </a>
-                            <a href="https://balaworkspace.github.io/Balamurugan-portfolio-/" target="_blank" rel="noopener" class="read read-outline">
-                                <i class='bx bx-link-external'></i> Live Demo
-                            </a>
-                        </div>
-                    </div>
-
+                <div class="section-head reveal">
+                    <p class="eyebrow">03 · Projects</p>
+                    <h2 class="section-title">Selected work</h2>
                 </div>
+
+                <!-- Featured project -->
+                <article class="project project-featured reveal">
+                    <div class="project-body">
+                        <div class="project-meta">
+                            <span class="project-tag">Featured · Generative AI</span>
+                            <span class="project-year">2026</span>
+                        </div>
+                        <h3>Multimodal RAG System</h3>
+                        <p>A full-stack retrieval-augmented generation app for chatting with your own documents. Uploaded files are split into chunks and embedded with Google's <code>gemini-embedding-001</code> model, then stored as 3072-dimension vectors in Supabase with pgvector. Each question runs a similarity search over those vectors, and Gemini 2.5 Flash streams back an answer grounded in the most relevant passages.</p>
+                        <ul class="project-points">
+                            <li>Document upload and file manager backed by Supabase</li>
+                            <li>Chunking and embedding pipeline with 3072-dimension vectors</li>
+                            <li>pgvector similarity search for context retrieval</li>
+                            <li>Real-time streaming chat responses</li>
+                            <li>Debugged and deployed end-to-end on Vercel</li>
+                        </ul>
+                        <ul class="stack">
+                            <li>Next.js</li><li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>Supabase</li><li>pgvector</li><li>Gemini API</li><li>Vercel</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://github.com/balaworkspace/multimodal-rag-system" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><i class='bx bxl-github'></i> View code</a>
+                        </div>
+                    </div>
+                    <div class="project-diagram" aria-hidden="true">
+                        <div class="flow-step"><i class='bx bx-upload'></i><span>Upload</span></div>
+                        <div class="flow-line"></div>
+                        <div class="flow-step"><i class='bx bx-cut'></i><span>Chunk</span></div>
+                        <div class="flow-line"></div>
+                        <div class="flow-step"><i class='bx bx-network-chart'></i><span>Embed</span></div>
+                        <div class="flow-line"></div>
+                        <div class="flow-step"><i class='bx bx-search-alt'></i><span>Retrieve</span></div>
+                        <div class="flow-line"></div>
+                        <div class="flow-step accent"><i class='bx bx-message-square-dots'></i><span>Answer</span></div>
+                    </div>
+                </article>
+
+                <div class="projects-grid">
+                    <article class="project reveal">
+                        <div class="project-meta">
+                            <span class="project-tag">Machine Learning</span>
+                        </div>
+                        <h3>Food Classification &amp; Calorie Prediction</h3>
+                        <p>A web app that classifies food images and estimates calories in real time. A CNN trained on 5,000+ labelled images reaches about 87% accuracy and is served through a Flask REST API.</p>
+                        <ul class="project-points">
+                            <li>~87% classification accuracy</li>
+                            <li>OpenCV preprocessing pipeline</li>
+                            <li>Image upload via REST API</li>
+                        </ul>
+                        <ul class="stack">
+                            <li>Python</li><li>Flask</li><li>Scikit-learn</li><li>OpenCV</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://github.com/balaworkspace" target="_blank" rel="noopener" class="link"><i class='bx bxl-github'></i> GitHub</a>
+                        </div>
+                    </article>
+
+                    <article class="project reveal">
+                        <div class="project-meta">
+                            <span class="project-tag">IoT</span>
+                        </div>
+                        <h3>IoT Greenhouse Monitoring System</h3>
+                        <p>A precision-agriculture prototype that streams temperature, humidity and soil-moisture readings from sensors to a central dashboard, with threshold-based alerts for timely climate control.</p>
+                        <ul class="project-points">
+                            <li>Real-time sensor data collection</li>
+                            <li>Automated threshold alerts</li>
+                            <li>MySQL storage for trend analysis</li>
+                        </ul>
+                        <ul class="stack">
+                            <li>Python</li><li>IoT sensors</li><li>MySQL</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://github.com/balaworkspace" target="_blank" rel="noopener" class="link"><i class='bx bxl-github'></i> GitHub</a>
+                        </div>
+                    </article>
+
+                    <article class="project reveal">
+                        <div class="project-meta">
+                            <span class="project-tag">Web</span>
+                        </div>
+                        <h3>Personal Portfolio</h3>
+                        <p>This site — a fast, responsive portfolio built with plain HTML, CSS and JavaScript, no framework. It deploys automatically to Vercel on every push to GitHub.</p>
+                        <ul class="project-points">
+                            <li>Responsive, accessible layout</li>
+                            <li>Lightweight with no build step</li>
+                            <li>Continuous deployment on Vercel</li>
+                        </ul>
+                        <ul class="stack">
+                            <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Vercel</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://github.com/balaworkspace/Balamurugan-portfolio-" target="_blank" rel="noopener" class="link"><i class='bx bxl-github'></i> GitHub</a>
+                        </div>
+                    </article>
+                </div>
+
+                <a href="https://github.com/balaworkspace" target="_blank" rel="noopener" class="more-link reveal">See more on GitHub <i class='bx bx-right-arrow-alt'></i></a>
             </div>
         </section>
 
         <!-- ===== EXPERIENCE & EDUCATION ===== -->
-        <section class="experience" id="experience">
+        <section class="section section-alt" id="experience">
             <div class="container">
-                <h1 class="sub-title">Experience &amp; <span>Education</span></h1>
+                <div class="section-head reveal">
+                    <p class="eyebrow">04 · Experience</p>
+                    <h2 class="section-title">Experience &amp; education</h2>
+                </div>
+
                 <div class="timeline-grid">
-
-                    <!-- Experience Column -->
-                    <div class="timeline-col">
-                        <h2 class="timeline-col-title"><i class='bx bx-briefcase'></i> Internships</h2>
-
-                        <div class="timeline-item">
-                            <div class="timeline-dot"></div>
-                            <div class="timeline-content">
+                    <div>
+                        <h3 class="col-title"><i class='bx bx-briefcase'></i> Experience</h3>
+                        <ol class="timeline">
+                            <li class="timeline-item reveal">
                                 <span class="timeline-date">2025</span>
-                                <h3>Web Development Intern</h3>
-                                <h4>Codebind Technologies, Coimbatore</h4>
+                                <h4>Web Development Intern</h4>
+                                <p class="timeline-org">CodeBind Technologies · Coimbatore</p>
                                 <ul>
-                                    <li>Developed and maintained responsive web pages using HTML, CSS, and JavaScript for client-facing projects.</li>
-                                    <li>Gained practical exposure to Git-based version control workflows and collaborative code reviews.</li>
+                                    <li>Built and maintained responsive web pages with HTML, CSS and JavaScript for client-facing projects.</li>
+                                    <li>Worked in a Git-based workflow with collaborative code reviews.</li>
                                 </ul>
-                                <div class="tech-stack">
-                                    <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Git</span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="timeline-item">
-                            <div class="timeline-dot"></div>
-                            <div class="timeline-content">
+                            </li>
+                            <li class="timeline-item reveal">
                                 <span class="timeline-date">2023</span>
-                                <h3>Python Development Intern</h3>
-                                <h4>Extazee Solution, Trichy</h4>
+                                <h4>Python Development Intern</h4>
+                                <p class="timeline-org">Extazee Solution · Trichy</p>
                                 <ul>
-                                    <li>Wrote Python scripts for data processing and automation tasks, significantly reducing manual effort.</li>
-                                    <li>Assisted in building and testing backend modules, deepening understanding of the full SDLC.</li>
+                                    <li>Wrote Python scripts for data processing and automation, cutting down manual work.</li>
+                                    <li>Helped build and test backend modules across the development lifecycle.</li>
                                 </ul>
-                                <div class="tech-stack">
-                                    <span>Python</span><span>Automation</span><span>Backend</span><span>Testing</span>
-                                </div>
-                            </div>
-                        </div>
+                            </li>
+                        </ol>
 
-                        <!-- Certifications -->
-                        <h2 class="timeline-col-title" style="margin-top:50px"><i class='bx bx-award'></i> Certifications</h2>
-                        <div class="cert-list">
-                            <div class="cert-item">
+                        <h3 class="col-title col-title-spaced"><i class='bx bx-award'></i> Certifications</h3>
+                        <ul class="certs">
+                            <li class="cert reveal cert-highlight">
                                 <i class='bx bxs-badge-check'></i>
                                 <div>
-                                    <strong>Full Stack Python Development</strong>
-                                    <span>Top Tech Developers — Apr 2026</span>
+                                    <strong>Applied AI &amp; ML Essentials</strong>
+                                    <span>Vishlesan i-Hub, IIT Patna · Tamil track · <em>In progress</em></span>
                                 </div>
-                            </div>
-                            <div class="cert-item">
+                            </li>
+                            <li class="cert reveal">
                                 <i class='bx bxs-badge-check'></i>
-                                <div>
-                                    <strong>Web Development</strong>
-                                    <span>Accenture / Don Bosco Tech — 2024</span>
-                                </div>
-                            </div>
-                            <div class="cert-item">
+                                <div><strong>Full Stack Python Development</strong><span>Top Tech Developers · 2026</span></div>
+                            </li>
+                            <li class="cert reveal">
                                 <i class='bx bxs-badge-check'></i>
-                                <div>
-                                    <strong>Programming in Java</strong>
-                                    <span>NPTEL — 2024</span>
-                                </div>
-                            </div>
-                            <div class="cert-item">
+                                <div><strong>Web Development</strong><span>Accenture / Don Bosco Tech · 2024</span></div>
+                            </li>
+                            <li class="cert reveal">
                                 <i class='bx bxs-badge-check'></i>
-                                <div>
-                                    <strong>Programming in Python</strong>
-                                    <span>Udemy — 2024</span>
-                                </div>
-                            </div>
-                            <div class="cert-item">
+                                <div><strong>Programming in Java</strong><span>NPTEL · 2024</span></div>
+                            </li>
+                            <li class="cert reveal">
                                 <i class='bx bxs-badge-check'></i>
-                                <div>
-                                    <strong>Job Ready Employability Skills</strong>
-                                    <span>Wadhwani Foundation — Aug 2024</span>
-                                </div>
-                            </div>
-                            <div class="cert-item">
+                                <div><strong>Programming in Python</strong><span>Udemy · 2024</span></div>
+                            </li>
+                            <li class="cert reveal">
                                 <i class='bx bxs-badge-check'></i>
-                                <div>
-                                    <strong>Progressive Web Apps Workshop</strong>
-                                    <span>DSU Trichy — 2024</span>
-                                </div>
-                            </div>
-                        </div>
+                                <div><strong>Job Ready Employability Skills</strong><span>Wadhwani Foundation · 2024</span></div>
+                            </li>
+                        </ul>
                     </div>
 
-                    <!-- Education Column -->
-                    <div class="timeline-col">
-                        <h2 class="timeline-col-title"><i class='bx bx-graduation'></i> Education</h2>
-
-                        <div class="timeline-item">
-                            <div class="timeline-dot"></div>
-                            <div class="timeline-content">
+                    <div>
+                        <h3 class="col-title"><i class='bx bx-book-open'></i> Education</h3>
+                        <ol class="timeline">
+                            <li class="timeline-item reveal">
                                 <span class="timeline-date">2024 – 2026</span>
-                                <h3>MCA — Master of Computer Applications</h3>
-                                <h4>Dhanalakshmi Srinivasan University, Trichy</h4>
-                                <p class="timeline-grade">Current: <strong>80%</strong></p>
-                            </div>
-                        </div>
-
-                        <div class="timeline-item">
-                            <div class="timeline-dot"></div>
-                            <div class="timeline-content">
+                                <h4>Master of Computer Applications (MCA)</h4>
+                                <p class="timeline-org">Dhanalakshmi Srinivasan University · Trichy</p>
+                                <p class="timeline-grade">Graduated · <strong>80%</strong></p>
+                            </li>
+                            <li class="timeline-item reveal">
                                 <span class="timeline-date">2021 – 2024</span>
-                                <h3>BCA — Bachelor of Computer Applications</h3>
-                                <h4>Bishop Heber College, Trichy</h4>
-                                <p class="timeline-grade">Score: <strong>60%</strong></p>
-                            </div>
-                        </div>
-
-                        <div class="timeline-item">
-                            <div class="timeline-dot"></div>
-                            <div class="timeline-content">
+                                <h4>Bachelor of Computer Applications (BCA)</h4>
+                                <p class="timeline-org">Bishop Heber College · Trichy</p>
+                                <p class="timeline-grade"><strong>60%</strong></p>
+                            </li>
+                            <li class="timeline-item reveal">
                                 <span class="timeline-date">2020 – 2021</span>
-                                <h3>HSC (Class XII)</h3>
-                                <h4>S R Vidhayalaya Matric HR Sec School, Ayyanarpuram</h4>
-                                <p class="timeline-grade">Score: <strong>77%</strong></p>
-                            </div>
-                        </div>
-
-                        <div class="timeline-item">
-                            <div class="timeline-dot"></div>
-                            <div class="timeline-content">
+                                <h4>Higher Secondary (Class XII)</h4>
+                                <p class="timeline-org">S R Vidhayalaya Matric Hr. Sec. School · Ayyanarpuram</p>
+                                <p class="timeline-grade"><strong>77%</strong></p>
+                            </li>
+                            <li class="timeline-item reveal">
                                 <span class="timeline-date">2018 – 2019</span>
-                                <h3>SSLC (Class X)</h3>
-                                <h4>St Antony's Matriculation School, Thuvarankurichy</h4>
-                                <p class="timeline-grade">Score: <strong>67%</strong></p>
-                            </div>
-                        </div>
+                                <h4>SSLC (Class X)</h4>
+                                <p class="timeline-org">St Antony's Matriculation School · Thuvarankurichy</p>
+                                <p class="timeline-grade"><strong>67%</strong></p>
+                            </li>
+                        </ol>
                     </div>
                 </div>
             </div>
         </section>
 
         <!-- ===== CONTACT ===== -->
-        <section class="contact" id="contact">
-            <div class="container">
-                <h1 class="sub-title">Contact <span>Me</span></h1>
+        <section class="section" id="contact">
+            <div class="container contact-grid">
+                <div class="contact-intro reveal">
+                    <p class="eyebrow">05 · Contact</p>
+                    <h2 class="section-title">Let's work together</h2>
+                    <p>I'm open to full-time Software Engineer and Full Stack Developer roles, remote or on-site. The quickest way to reach me is by email.</p>
 
-                <div class="contact-container">
-                    <div class="contact-info">
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class='bx bxs-phone'></i>
-                            </div>
-                            <div class="contact-details">
-                                <h3>Phone</h3>
-                                <p><a href="tel:+916381343692">+91 6381343692</a></p>
-                            </div>
-                        </div>
+                    <ul class="contact-list">
+                        <li>
+                            <span class="contact-icon"><i class='bx bx-envelope'></i></span>
+                            <div><small>Email</small><a href="mailto:balaworkspace1@gmail.com">balaworkspace1@gmail.com</a></div>
+                        </li>
+                        <li>
+                            <span class="contact-icon"><i class='bx bx-phone'></i></span>
+                            <div><small>Phone</small><a href="tel:+916381343692">+91 63813 43692</a></div>
+                        </li>
+                        <li>
+                            <span class="contact-icon"><i class='bx bx-map'></i></span>
+                            <div><small>Location</small><span>Sivaganga, Tamil Nadu</span></div>
+                        </li>
+                    </ul>
 
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class='bx bxs-envelope'></i>
-                            </div>
-                            <div class="contact-details">
-                                <h3>Email</h3>
-                                <p><a href="mailto:balaworkspace1@gmail.com">balaworkspace1@gmail.com</a></p>
-                            </div>
-                        </div>
-
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class='bx bxs-map'></i>
-                            </div>
-                            <div class="contact-details">
-                                <h3>Location</h3>
-                                <p>Sivaganga, Tamil Nadu 630309</p>
-                                <p>Open to Remote &amp; On-site Opportunities</p>
-                            </div>
-                        </div>
-
-                        <div class="contact-social">
-                            <h3>Connect With Me</h3>
-                            <div class="social-links">
-                                <a href="mailto:balaworkspace1@gmail.com" class="social-link" aria-label="Email"><i class='bx bxs-envelope'></i></a>
-                                <a href="https://www.linkedin.com/in/balamurugan30" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
-                                <a href="https://github.com/balaworkspace" target="_blank" rel="noopener" class="social-link" aria-label="GitHub"><i class='bx bxl-github'></i></a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="contact-form">
-                        <form id="contactForm">
-                            <div class="form-group">
-                                <div class="input-group">
-                                    <input type="text" id="firstName" name="firstName" required autocomplete="given-name">
-                                    <label for="firstName">First Name</label>
-                                </div>
-                                <div class="input-group">
-                                    <input type="text" id="lastName" name="lastName" required autocomplete="family-name">
-                                    <label for="lastName">Last Name</label>
-                                </div>
-                            </div>
-
-                            <div class="form-group">
-                                <div class="input-group">
-                                    <input type="email" id="email" name="email" required autocomplete="email">
-                                    <label for="email">Email Address</label>
-                                </div>
-                                <div class="input-group">
-                                    <input type="tel" id="phone" name="phone" autocomplete="tel">
-                                    <label for="phone">Phone Number</label>
-                                </div>
-                            </div>
-
-                            <div class="form-group full-width">
-                                <div class="input-group">
-                                    <input type="text" id="subject" name="subject" required>
-                                    <label for="subject">Subject</label>
-                                </div>
-                            </div>
-
-                            <div class="form-group full-width">
-                                <div class="input-group">
-                                    <textarea id="message" name="message" rows="6" required></textarea>
-                                    <label for="message">Your Message</label>
-                                </div>
-                            </div>
-
-                            <button type="submit" class="submit-btn" aria-label="Send Message">
-                                <span class="btn-text">Send Message</span>
-                                <i class='bx bx-send'></i>
-                            </button>
-                        </form>
-
-                        <div class="form-status" id="formStatus" role="alert"></div>
+                    <div class="contact-social">
+                        <a href="https://www.linkedin.com/in/balamurugan30" target="_blank" rel="noopener" class="btn btn-ghost btn-sm"><i class='bx bxl-linkedin'></i> LinkedIn</a>
+                        <a href="https://github.com/balaworkspace" target="_blank" rel="noopener" class="btn btn-ghost btn-sm"><i class='bx bxl-github'></i> GitHub</a>
                     </div>
                 </div>
+
+                <form class="contact-form reveal" id="contactForm" novalidate>
+                    <div class="field-row">
+                        <div class="field">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" autocomplete="name" required>
+                        </div>
+                        <div class="field">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" autocomplete="email" required>
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="field">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Send message <i class='bx bx-send'></i></button>
+                    <p class="form-note" id="formStatus" role="status">This opens your email app with the message filled in.</p>
+                </form>
             </div>
         </section>
+    </main>
 
-        <!-- ===== FOOTER ===== -->
-        <footer class="footer">
-            <p>© 2026 Balamurugan S. Designed &amp; Developed with ❤️ using HTML, CSS &amp; JavaScript.</p>
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>© <span id="year">2026</span> Balamurugan S</p>
             <div class="footer-links">
-                <a href="#home">Home</a>
-                <a href="#about">About</a>
-                <a href="#projects">Projects</a>
-                <a href="#contact">Contact</a>
+                <a href="https://github.com/balaworkspace" target="_blank" rel="noopener" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+                <a href="https://www.linkedin.com/in/balamurugan30" target="_blank" rel="noopener" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                <a href="mailto:balaworkspace1@gmail.com" aria-label="Email"><i class='bx bx-envelope'></i></a>
             </div>
-        </footer>
+        </div>
+    </footer>
 
-        <script src="main.js"></script>
-    </body>
+    <script src="main.js"></script>
+</body>
 </html>

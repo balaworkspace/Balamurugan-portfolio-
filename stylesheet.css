@@ -618,9 +618,11 @@ code {
 
 .projects-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(6, 1fr);
     gap: 20px;
 }
+.projects-grid .project { grid-column: span 2; }
+.projects-grid .project:nth-child(n+4) { grid-column: span 3; }
 
 .more-link {
     display: inline-flex;
@@ -921,6 +923,8 @@ code {
 @media (max-width: 1000px) {
     .skills-grid,
     .projects-grid { grid-template-columns: repeat(2, 1fr); }
+    .projects-grid .project,
+    .projects-grid .project:nth-child(n+4) { grid-column: auto; }
     .project-featured { grid-template-columns: 1fr; }
     .project-diagram {
         flex-direction: row;

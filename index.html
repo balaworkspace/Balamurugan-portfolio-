@@ -108,16 +108,27 @@
                     </div>
                 </article>
 
-                <div class="more">
-                    <article data-chunk="Chat with your PDF">
+                <article class="split split-flip" data-chunk="Chat with your PDF">
+                    <a class="shot" href="https://chatwithpdf---rag-app.streamlit.app/" target="_blank" rel="noopener">
+                        <img src="chat-with-pdf.jpg" alt="Chat with your PDF answering “What did Balamurugan do in his two internships?” from an uploaded resume" width="1280" height="800" loading="lazy">
+                    </a>
+                    <div>
                         <h3>Chat with your PDF</h3>
-                        <p>A smaller AI app in Python, also using RAG. It splits a PDF into overlapping chunks, searches them with ChromaDB, and answers only from what it finds, or says the answer isn't there.</p>
+                        <p>A smaller AI app in Python, also using RAG. Upload a PDF, ask a question, and get an answer that comes only from that document.</p>
+                        <ul>
+                            <li>Splits the text into overlapping chunks and searches them with ChromaDB</li>
+                            <li>Sends the best matches to a language model hosted by Groq</li>
+                            <li>Says so when the answer isn't in the document</li>
+                        </ul>
                         <p class="stack">Python, Streamlit, ChromaDB, Groq</p>
                         <p class="links">
                             <a href="https://chatwithpdf---rag-app.streamlit.app/" target="_blank" rel="noopener">Open app</a>
                             <a href="https://github.com/balaworkspace/ChatWithPdf---RAG" target="_blank" rel="noopener">View code</a>
                         </p>
-                    </article>
+                    </div>
+                </article>
+
+                <div class="more">
                     <article data-chunk="Food classification and calorie prediction">
                         <h3>Food classification and calorie prediction</h3>
                         <p>A Flask machine learning app that recognises food in an uploaded photo and shows its calories with a chart. Built on Maharsh Suryawala's open-source <a href="https://github.com/MaharshSuryawala/Food-Image-Recognition" target="_blank" rel="noopener">food recognition project</a>.</p>
